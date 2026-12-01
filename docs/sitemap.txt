@@ -27,7 +27,6 @@ https://yastango2g-droid.github.io/hojokin/area/osaka.html
 https://yastango2g-droid.github.io/hojokin/area/fukui.html
 https://yastango2g-droid.github.io/hojokin/area/miyazaki.html
 https://yastango2g-droid.github.io/hojokin/area/mie.html
-https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDYR2MAP.html
 https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDbyjMAD.html
 https://yastango2g-droid.github.io/hojokin/s/a0WfQ0000047V4oUAE.html
 https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDe82MAD.html
@@ -38,6 +37,7 @@ https://yastango2g-droid.github.io/hojokin/s/a0WfQ000003dVevUAE.html
 https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDXkTMAX.html
 https://yastango2g-droid.github.io/hojokin/s/a0WfQ000003rcVFUAY.html
 https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDXmVMAX.html
+https://yastango2g-droid.github.io/hojokin/s/a0WfQ000004H0qvUAC.html
 https://yastango2g-droid.github.io/hojokin/s/a0WfQ000003tCA5UAM.html
 https://yastango2g-droid.github.io/hojokin/s/a0WfQ000003iibVUAQ.html
 https://yastango2g-droid.github.io/hojokin/s/a0WfQ000003kEuHUAU.html
@@ -108,6 +108,7 @@ https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDYW6MAP.html
 https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDYW7MAP.html
 https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDYW2MAP.html
 https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDeRiMAL.html
+https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDdNtMAL.html
 https://yastango2g-droid.github.io/hojokin/s/a0WfQ000004HZ0fUAG.html
 https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDYvPMAX.html
 https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDYUUMA5.html
@@ -125,6 +126,10 @@ https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDK76MAH.html
 https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDc0YMAT.html
 https://yastango2g-droid.github.io/hojokin/s/a0WfQ000003ps4fUAA.html
 https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDdemMAD.html
+https://yastango2g-droid.github.io/hojokin/s/a0WfQ000004RFQTUA4.html
+https://yastango2g-droid.github.io/hojokin/s/a0WfQ000004REW1UAO.html
+https://yastango2g-droid.github.io/hojokin/s/a0WfQ000004RG4nUAG.html
+https://yastango2g-droid.github.io/hojokin/s/a0WfQ000004RFGnUAO.html
 https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDap3MAD.html
 https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDYa0MAH.html
 https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDYa5MAH.html
