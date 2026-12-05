@@ -4659,8 +4659,8 @@
   "is_enable_multiple_request": true,
   "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYefMAH",
   "institution_name": "観光関連事業者デジタルシフト応援事業",
-  "summary_src_hash": "814f371dc80caff1d9e48fc59ddd7494db10c8d4",
-  "summary": "東京都内の中小の宿泊事業者向けに、宿泊税条例の改正に伴うシステム導入改修等を支援する補助金です。目的は、宿泊事業者の事務負担を軽減し、宿泊税の円滑な徴収を図ることです。対象は、旅館業法や特区民泊事業者、住宅宿泊事業者として営業している中小企業者または個人事業主です。"
+  "summary": "東京都内の中小の宿泊事業者向けに、宿泊税条例の改正に伴うシステム導入改修等を支援する補助金です。目的は、宿泊事業者の事務負担を軽減し、宿泊税の円滑な徴収を図ることです。対象は、旅館業法や特区民泊事業者、住宅宿泊事業者として営業している中小企業者または個人事業主です。",
+  "summary_src_hash": "814f371dc80caff1d9e48fc59ddd7494db10c8d4"
  },
  "a0WfQ000003MWE2UAO": {
   "id": "a0WfQ000003MWE2UAO",
