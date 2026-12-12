@@ -19,7 +19,8 @@
   "is_enable_multiple_request": true,
   "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0W2x000005iqyXEAQ",
   "institution_name": "EMPの普及促進に係る補助金",
-  "summary_src_hash": "4ccecc1a99688b6f838d0d43e663671bc80108d0"
+  "summary_src_hash": "4ccecc1a99688b6f838d0d43e663671bc80108d0",
+  "summary": "本文に具体的な情報が記載されていないため、補助金の目的や対象事業についての要約を作成することができません。具体的な内容が提供されると、適切な要約を行うことが可能です。"
  },
  "a0W2x000007CStEEAW": {
   "id": "a0W2x000007CStEEAW",
@@ -2131,8 +2132,8 @@
   "is_enable_multiple_request": true,
   "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004MkbNUAS",
   "institution_name": "令和８年度GX戦略地域制度におけるコンビナート等再生に向けた事業化促進事業（コンビナート等再生Pre-FEED補助金）",
-  "summary_src_hash": "1b1700566ec60d868baa85bec4403e90157275fe",
-  "summary": "この補助金は、コンビナート等の再生に向けた事業化を促進するためのもので、特に事前着手届出を行った場合に、緊急性や必要性が認められた経費を補助対象とすることが可能です。補助対象経費は原則として交付決定後に発注や契約を行ったものですが、特例として事前着手が受理された場合には、事前に発生した経費も認められる場合があります。"
+  "summary": "この補助金は、コンビナート等の再生に向けた事業化を促進するためのもので、特に事前着手届出を行った場合に、緊急性や必要性が認められた経費を補助対象とすることが可能です。補助対象経費は原則として交付決定後に発注や契約を行ったものですが、特例として事前着手が受理された場合には、事前に発生した経費も認められる場合があります。",
+  "summary_src_hash": "1b1700566ec60d868baa85bec4403e90157275fe"
  },
  "a0WJ200000CDdm6MAD": {
   "id": "a0WJ200000CDdm6MAD",
@@ -2729,8 +2730,8 @@
   "is_enable_multiple_request": true,
   "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004PHPxUAO",
   "institution_name": "令和８年度二酸化炭素排出抑制対策事業費等補助金 脱炭素型循環経済システム構築促進事業 （うち、プラスチック等資源循環システム構築実証事業）",
-  "summary_src_hash": "5e979573b133a452b72647d46db68e57a8976d28",
-  "summary": "この補助金は、化石由来資源を代替する省CO2型バイオプラスチックへの転換や、プラスチック等のリサイクル困難素材のリサイクルプロセス構築を行う事業に使える。具体的には、再生可能資源への転換、リサイクルプロセスの構築、廃棄物を用いた省CO2型ジェット燃料の製造、廃油のリサイクルプロセス構築などが対象となる。"
+  "summary": "この補助金は、化石由来資源を代替する省CO2型バイオプラスチックへの転換や、プラスチック等のリサイクル困難素材のリサイクルプロセス構築を行う事業に使える。具体的には、再生可能資源への転換、リサイクルプロセスの構築、廃棄物を用いた省CO2型ジェット燃料の製造、廃油のリサイクルプロセス構築などが対象となる。",
+  "summary_src_hash": "5e979573b133a452b72647d46db68e57a8976d28"
  },
  "a0WJ200000CDYCmMAP": {
   "id": "a0WJ200000CDYCmMAP",
@@ -3005,8 +3006,8 @@
   "is_enable_multiple_request": true,
   "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004MnxRUAS",
   "institution_name": "令和８年度GX戦略地域制度におけるコンビナート等再生に向けた事業化促進事業（コンビナート等再生Pre-FEED補助金）",
-  "summary_src_hash": "3c6a8cf41ab1320c17aacf04ca9ccd8667f4bbfe",
-  "summary": "この補助金は、「GX戦略地域制度」の「コンビナート等再生型」有望地域において、新事業の担い手による投資を支援することを目的としています。具体的には、インフラ転換や共用ユーティリティの拡張、共用施設のリノベーションに関する基本・詳細設計、事業収益性評価、事業計画策定などに必要な初期経費を支援します。対象事業には、燃料転換、製造プロセス転換、GX製品の製造・研究開発、共用設備・施設の稼働が含まれます。"
+  "summary": "この補助金は、「GX戦略地域制度」の「コンビナート等再生型」有望地域において、新事業の担い手による投資を支援することを目的としています。具体的には、インフラ転換や共用ユーティリティの拡張、共用施設のリノベーションに関する基本・詳細設計、事業収益性評価、事業計画策定などに必要な初期経費を支援します。対象事業には、燃料転換、製造プロセス転換、GX製品の製造・研究開発、共用設備・施設の稼働が含まれます。",
+  "summary_src_hash": "3c6a8cf41ab1320c17aacf04ca9ccd8667f4bbfe"
  },
  "a0WfQ000003iibVUAQ": {
   "id": "a0WfQ000003iibVUAQ",
@@ -3074,8 +3075,8 @@
   "is_enable_multiple_request": false,
   "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003l4EXUAY",
   "institution_name": "令和8年度先端医療機器アクセラレーションプロジェクト補助金（継続）",
-  "summary_src_hash": "185b950a6c73e66946bf66d3bdad5f455548943b",
-  "summary": "本補助金は、中小企業者が高度管理医療機器等の先端医療機器の開発及び事業化に要する経費の一部を支援するものです。応募資格として、先端医療機器アクセラレーションプロジェクトに採択され、専門家による集中支援を受けている企業が対象となります。開発は東京都内を中心に行う必要があります。"
+  "summary": "本補助金は、中小企業者が高度管理医療機器等の先端医療機器の開発及び事業化に要する経費の一部を支援するものです。応募資格として、先端医療機器アクセラレーションプロジェクトに採択され、専門家による集中支援を受けている企業が対象となります。開発は東京都内を中心に行う必要があります。",
+  "summary_src_hash": "185b950a6c73e66946bf66d3bdad5f455548943b"
  },
  "a0WfQ000003l0m2UAA": {
   "id": "a0WfQ000003l0m2UAA",
@@ -3097,8 +3098,8 @@
   "is_enable_multiple_request": false,
   "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003l0m2UAA",
   "institution_name": "令和8年度先端医療機器アクセラレーションプロジェクト補助金（継続）",
-  "summary_src_hash": "8446831ba8168eabc290d722bd43e5ecf01bc8cc",
-  "summary": "この補助金は、中小企業が高度管理医療機器等の先端医療機器の開発及び事業化に要する経費の一部を支援するものです。特に、東京都内を中心に開発を行う企業が対象で、専門家の支援を受けながら取り組むことが求められています。"
+  "summary": "この補助金は、中小企業が高度管理医療機器等の先端医療機器の開発及び事業化に要する経費の一部を支援するものです。特に、東京都内を中心に開発を行う企業が対象で、専門家の支援を受けながら取り組むことが求められています。",
+  "summary_src_hash": "8446831ba8168eabc290d722bd43e5ecf01bc8cc"
  },
  "a0WJ200000CDVn4MAH": {
   "id": "a0WJ200000CDVn4MAH",
@@ -5096,8 +5097,8 @@
   "is_enable_multiple_request": true,
   "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ0000046M0LUAU",
   "institution_name": "ポスト５Ｇ情報通信システム基盤強化研究開発事業",
-  "summary_src_hash": "76c8c52d94570d7a1f62747b6c208cb7f71190cf",
-  "summary": "この補助金は、ポスト5G情報通信システム基盤の強化を目的とした研究開発事業に関連しており、特に社会課題解決に向けた量子コンピュータの次世代機の開発と実証を加速するためのものです。"
+  "summary": "この補助金は、ポスト5G情報通信システム基盤の強化を目的とした研究開発事業に関連しており、特に社会課題解決に向けた量子コンピュータの次世代機の開発と実証を加速するためのものです。",
+  "summary_src_hash": "76c8c52d94570d7a1f62747b6c208cb7f71190cf"
  },
  "a0WfQ000003kp5pUAA": {
   "id": "a0WfQ000003kp5pUAA",
