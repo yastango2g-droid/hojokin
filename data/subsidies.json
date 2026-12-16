@@ -2822,8 +2822,8 @@
   "is_enable_multiple_request": true,
   "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004PoIfUAK",
   "institution_name": "二酸化炭素排出抑制対策等補助金",
-  "summary_src_hash": "154025b8e1f278d1fe6c47eac77065ae89bb1b51",
-  "summary": "再エネ関連製品（太陽光パネル、リチウムイオン電池、風力発電設備）やその他の製品から鉄・非鉄金属・レアメタル等をリユースまたはリサイクルする技術やスキームの実証に使える補助金です。脱炭素型の取り組みを通じて、エネルギー起源CO2の削減や環境負荷の低減を目指す事業が対象となります。"
+  "summary": "再エネ関連製品（太陽光パネル、リチウムイオン電池、風力発電設備）やその他の製品から鉄・非鉄金属・レアメタル等をリユースまたはリサイクルする技術やスキームの実証に使える補助金です。脱炭素型の取り組みを通じて、エネルギー起源CO2の削減や環境負荷の低減を目指す事業が対象となります。",
+  "summary_src_hash": "154025b8e1f278d1fe6c47eac77065ae89bb1b51"
  },
  "a0WJ200000CDdABMA1": {
   "id": "a0WJ200000CDdABMA1",
@@ -4387,29 +4387,6 @@
   "summary": "この補助金は、会員の資質向上事業および医療と健康に関する都民への普及啓発事業に対して提供されるもので、地域の保健医療の確保と充実、患者中心の医療の実現を目的としています。対象となるのは、公益社団法人東京都医師会および東京都歯科医師会です。",
   "summary_src_hash": "447df6bc89536814b4a1e9143068450cada1fe78"
  },
- "a0WfQ000003qLZhUAM": {
-  "id": "a0WfQ000003qLZhUAM",
-  "name": "S-00009985",
-  "title": "「ポスト５Ｇ情報通信システム基盤強化研究開発事業／記録レス介護実現のための介護特化モデル等に関する研究開発（委託）」の公募",
-  "subsidy_catch_phrase": null,
-  "detail": "<p><span style=\"font-size: 16px;\">国立研究開発法人新エネルギー・産業技術総合開発機構（NEDO）は、「</span><span style=\"font-size: 16px;\">ポスト５Ｇ情報通信システム基盤強化研究開発事業／記録レス介護実現のための介護特化モデル等に関する研究開発（委託）</span><span style=\"font-size: 16px;\">」の実施者を広く一般に公募いたします。本件について受託を希望する方は、NEDO HPをご確認いただき御応募ください。</span></p><p><a href=\"https://www.nedo.go.jp/koubo/CD2_100456.html\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"font-size: 16px;\">https://www.nedo.go.jp/koubo/CD2_100456.html</a></p>",
-  "use_purpose": "研究開発・実証事業を行いたい",
-  "industry": "学術研究、専門・技術サービス業",
-  "target_area_search": "全国",
-  "target_area_detail": null,
-  "target_number_of_employees": "従業員数の制約なし",
-  "subsidy_rate": null,
-  "subsidy_max_limit": 0,
-  "acceptance_start_datetime": "2026-11-16T01:00Z",
-  "acceptance_end_datetime": "2026-12-16T03:00Z",
-  "project_end_deadline": null,
-  "request_reception_presence": "有",
-  "is_enable_multiple_request": true,
-  "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003qLZhUAM",
-  "institution_name": "ポスト５Ｇ情報通信システム基盤強化研究開発事業",
-  "summary": "この補助金は、ポスト5G情報通信システム基盤の強化や、記録レス介護を実現するための介護特化モデルに関する研究開発に使用できる。",
-  "summary_src_hash": "86835548dd7d4effc933f0c5d7e461e6808379d7"
- },
  "a0WJ200000CDY2OMAX": {
   "id": "a0WJ200000CDY2OMAX",
   "name": "S-00008400",
@@ -4453,8 +4430,8 @@
   "is_enable_multiple_request": true,
   "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYkCMAX",
   "institution_name": "プラスチック資源・金属資源等のバリューチェーン脱炭素化 のための高度化設備導入等促進事業",
-  "summary_src_hash": "51e6f44dbc530a7a101cf3592377acc4a58f4ae7",
-  "summary": "廃太陽光パネルのリサイクル設備を導入するための経費の一部を補助する事業です。この補助金は、太陽光パネルのリサイクル促進やリサイクルプロセス全体の二酸化炭素排出抑制を目的としており、ガラス、セル、フレームの分離を行い、素材ごとのリサイクルの高度化を図るための設備導入に使われます。"
+  "summary": "廃太陽光パネルのリサイクル設備を導入するための経費の一部を補助する事業です。この補助金は、太陽光パネルのリサイクル促進やリサイクルプロセス全体の二酸化炭素排出抑制を目的としており、ガラス、セル、フレームの分離を行い、素材ごとのリサイクルの高度化を図るための設備導入に使われます。",
+  "summary_src_hash": "51e6f44dbc530a7a101cf3592377acc4a58f4ae7"
  },
  "a0WJ200000CDY2TMAX": {
   "id": "a0WJ200000CDY2TMAX",
@@ -4982,8 +4959,8 @@
   "is_enable_multiple_request": true,
   "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYjRMAX",
   "institution_name": "プラスチック資源・金属資源等のバリューチェーン脱炭素化 のための高度化設備導入等促進事業",
-  "summary_src_hash": "35e433ca88568c5717f109e55a508383178ec622",
-  "summary": "従来の化石資源由来プラスチックを代替する再生可能資源由来素材の製造に係る設備導入に対する補助金です。具体的には、バイオプラスチックやパルプなどの国内導入を拡大し、脱炭素社会の実現や循環経済への移行を目指す事業が対象となります。補助金は、エネルギー起源の二酸化炭素排出抑制を図る省CO2型の資源循環高度化設備の導入に関連しています。"
+  "summary": "従来の化石資源由来プラスチックを代替する再生可能資源由来素材の製造に係る設備導入に対する補助金です。具体的には、バイオプラスチックやパルプなどの国内導入を拡大し、脱炭素社会の実現や循環経済への移行を目指す事業が対象となります。補助金は、エネルギー起源の二酸化炭素排出抑制を図る省CO2型の資源循環高度化設備の導入に関連しています。",
+  "summary_src_hash": "35e433ca88568c5717f109e55a508383178ec622"
  },
  "a0WJ200000CDYkHMAX": {
   "id": "a0WJ200000CDYkHMAX",
@@ -5005,8 +4982,8 @@
   "is_enable_multiple_request": true,
   "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYkHMAX",
   "institution_name": "プラスチック資源・金属資源等のバリューチェーン脱炭素化 のための高度化設備導入等促進事業",
-  "summary_src_hash": "85661872dcdfa57ac73b876b4996c57e8f3cf50a",
-  "summary": "廃リチウム蓄電池のリサイクル設備を導入するための経費の一部を補助する事業です。この補助金は、リチウム蓄電池のリサイクル促進や、リサイクルプロセス全体のエネルギー起源二酸化炭素の排出抑制を目的としています。具体的には、放電、熱処理、破砕、分離、化学処理などを行う設備の導入が対象となります。"
+  "summary": "廃リチウム蓄電池のリサイクル設備を導入するための経費の一部を補助する事業です。この補助金は、リチウム蓄電池のリサイクル促進や、リサイクルプロセス全体のエネルギー起源二酸化炭素の排出抑制を目的としています。具体的には、放電、熱処理、破砕、分離、化学処理などを行う設備の導入が対象となります。",
+  "summary_src_hash": "85661872dcdfa57ac73b876b4996c57e8f3cf50a"
  },
  "a0WJ200000CDYk0MAH": {
   "id": "a0WJ200000CDYk0MAH",
@@ -5028,8 +5005,8 @@
   "is_enable_multiple_request": true,
   "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYk0MAH",
   "institution_name": "プラスチック資源・金属資源等のバリューチェーン脱炭素化 のための高度化設備導入等促進事業",
-  "summary_src_hash": "4c11b9aaf8ce1003497c516c69df450d8364bc9c",
-  "summary": "都市鉱山のリサイクルを促進するため、金属の高度破砕・選別設備を導入する事業に対して補助金が提供されます。この補助金は、エネルギー起源の二酸化炭素排出抑制を図り、リサイクル工程における素材の量や質を向上させることを目的としています。対象は民間企業や一般社団法人などで、日本国内の事業所に限られます。"
+  "summary": "都市鉱山のリサイクルを促進するため、金属の高度破砕・選別設備を導入する事業に対して補助金が提供されます。この補助金は、エネルギー起源の二酸化炭素排出抑制を図り、リサイクル工程における素材の量や質を向上させることを目的としています。対象は民間企業や一般社団法人などで、日本国内の事業所に限られます。",
+  "summary_src_hash": "4c11b9aaf8ce1003497c516c69df450d8364bc9c"
  },
  "a0WfQ000003kp5pUAA": {
   "id": "a0WfQ000003kp5pUAA",
@@ -5097,8 +5074,8 @@
   "is_enable_multiple_request": true,
   "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYiwMAH",
   "institution_name": "プラスチック資源・金属資源等のバリューチェーン脱炭素化 のための高度化設備導入等促進事業",
-  "summary_src_hash": "b66a66779a313d676fd44af082c6a5a65ab65db4",
-  "summary": "廃プラスチックのリサイクル・リユースを促進するための、省CO2型の資源循環高度化設備の導入に対する補助金です。具体的には、リサイクルプロセス全体のエネルギー起源二酸化炭素の排出抑制や、リサイクルできなかったものへの量的拡大、高品質な再生素材の供給を目指す事業、またはプラスチック使用量削減に資するリユース設備の導入が対象となります。"
+  "summary": "廃プラスチックのリサイクル・リユースを促進するための、省CO2型の資源循環高度化設備の導入に対する補助金です。具体的には、リサイクルプロセス全体のエネルギー起源二酸化炭素の排出抑制や、リサイクルできなかったものへの量的拡大、高品質な再生素材の供給を目指す事業、またはプラスチック使用量削減に資するリユース設備の導入が対象となります。",
+  "summary_src_hash": "b66a66779a313d676fd44af082c6a5a65ab65db4"
  },
  "a0WfQ000003kpc5UAA": {
   "id": "a0WfQ000003kpc5UAA",
@@ -5168,6 +5145,29 @@
   "institution_name": "バス事業者人材開発支援奨励金",
   "summary": "都内の乗合バス事業者が、女性、若者または就職氷河期世代を新たにバス運転手として正規雇用し、大型二種免許の取得に必要な講習費用を全額負担する場合に奨励金が支給されます。対象は都内に本社または主たる事業所を持つ中小企業等で、東京都内を含む路線で運行している事業者です。",
   "summary_src_hash": "1e6c77084faa5d7142d0e76e22e5b9044347fcbd"
+ },
+ "a0WfQ000003qLZhUAM": {
+  "id": "a0WfQ000003qLZhUAM",
+  "name": "S-00009985",
+  "title": "「ポスト５Ｇ情報通信システム基盤強化研究開発事業／記録レス介護実現のための介護特化モデル等に関する研究開発（委託）」の公募",
+  "subsidy_catch_phrase": null,
+  "detail": "<p><span style=\"font-size: 16px;\">■更新情報​</span></p><p><span style=\"font-size: 16px;\">2026年12月16日：【期間延長】提案書類の提出期限を2026年12月28日正午まで延長しました。</span></p><p><br></p><p><span style=\"font-size: 16px;\">国立研究開発法人新エネルギー・産業技術総合開発機構（NEDO）は、「ポスト５Ｇ情報通信システム基盤強化研究開発事業／記録レス介護実現のための介護特化モデル等に関する研究開発（委託）」の実施者を広く一般に公募いたします。本件について受託を希望する方は、NEDO HPをご確認いただき御応募ください。</span></p><p><a href=\"https://www.nedo.go.jp/koubo/CD2_100456.html\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"font-size: 16px;\">https://www.nedo.go.jp/koubo/CD2_100456.html</a></p>",
+  "use_purpose": "研究開発・実証事業を行いたい",
+  "industry": "学術研究、専門・技術サービス業",
+  "target_area_search": "全国",
+  "target_area_detail": null,
+  "target_number_of_employees": "従業員数の制約なし",
+  "subsidy_rate": null,
+  "subsidy_max_limit": 0,
+  "acceptance_start_datetime": "2026-11-16T01:00Z",
+  "acceptance_end_datetime": "2026-12-28T03:00Z",
+  "project_end_deadline": null,
+  "request_reception_presence": "有",
+  "is_enable_multiple_request": true,
+  "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003qLZhUAM",
+  "institution_name": "ポスト５Ｇ情報通信システム基盤強化研究開発事業",
+  "summary": "この補助金は、ポスト5G情報通信システム基盤の強化を目的とした研究開発事業に関連しており、特に記録レス介護を実現するための介護特化モデル等に関する研究開発に使用できる。",
+  "summary_src_hash": "649a11e36a548f8cd6706e0a0d033a4793a34c71"
  },
  "a0WfQ000003pvCDUAY": {
   "id": "a0WfQ000003pvCDUAY",
