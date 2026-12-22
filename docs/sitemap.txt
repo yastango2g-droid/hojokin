@@ -26,8 +26,8 @@ https://yastango2g-droid.github.io/hojokin/area/ehime.html
 https://yastango2g-droid.github.io/hojokin/area/fukui.html
 https://yastango2g-droid.github.io/hojokin/area/miyazaki.html
 https://yastango2g-droid.github.io/hojokin/area/osaka.html
+https://yastango2g-droid.github.io/hojokin/area/hokkaido.html
 https://yastango2g-droid.github.io/hojokin/area/mie.html
-https://yastango2g-droid.github.io/hojokin/s/a0WfQ000003xRGzUAM.html
 https://yastango2g-droid.github.io/hojokin/s/a0WfQ0000043Od4UAE.html
 https://yastango2g-droid.github.io/hojokin/s/a0WfQ000003cAFxUAM.html
 https://yastango2g-droid.github.io/hojokin/s/a0WfQ000003rYGLUA2.html
@@ -60,6 +60,7 @@ https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDKBZMA5.html
 https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDHQZMA5.html
 https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDYZ7MAP.html
 https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDQuHMAX.html
+https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDWZ9MAP.html
 https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDaTCMA1.html
 https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDY7KMAX.html
 https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDZ2OMAX.html
@@ -72,7 +73,6 @@ https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDK7NMAX.html
 https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDK7OMAX.html
 https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDe4iMAD.html
 https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDe4nMAD.html
-https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDWZ9MAP.html
 https://yastango2g-droid.github.io/hojokin/s/a0WfQ000004HcxpUAC.html
 https://yastango2g-droid.github.io/hojokin/s/a0WfQ000004XbmTUAS.html
 https://yastango2g-droid.github.io/hojokin/s/a0WfQ000004LT4jUAG.html
@@ -167,6 +167,7 @@ https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDYvRMAX.html
 https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDYvXMAX.html
 https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDZz6MAH.html
 https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDdtHMAT.html
+https://yastango2g-droid.github.io/hojokin/s/a0WfQ000004YQPBUA4.html
 https://yastango2g-droid.github.io/hojokin/s/a0WfQ000003CWvFUAW.html
 https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDY9gMAH.html
 https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDYefMAH.html
@@ -248,6 +249,7 @@ https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDaTOMA1.html
 https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDbosMAD.html
 https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDYimMAH.html
 https://yastango2g-droid.github.io/hojokin/s/a0WfQ000003n4bqUAA.html
+https://yastango2g-droid.github.io/hojokin/s/a0WfQ000004YQ93UAG.html
 https://yastango2g-droid.github.io/hojokin/s/a0WJ2000000pSPQMA2.html
 https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDdtMMAT.html
 https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDeYjMAL.html
