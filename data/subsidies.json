@@ -2891,8 +2891,8 @@
   "is_enable_multiple_request": false,
   "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004YQPBUA4",
   "institution_name": "旭川市 IT・デザイン関連企業 進出支援補助金",
-  "summary_src_hash": "9ecadf37d237c5a023b5ef05b4074afe2eac6374",
-  "summary": "IT・デザイン関連企業が旭川市内に新たに事業所を開設する際に利用できる補助金です。対象となる経費には、事業所及び月極駐車場の賃借料、通信回線使用料、市内データセンターのストレージサービス利用料が含まれます。補助金は、企業の立地促進や地域産業の活性化を目的としています。"
+  "summary": "IT・デザイン関連企業が旭川市内に新たに事業所を開設する際に利用できる補助金です。対象となる経費には、事業所及び月極駐車場の賃借料、通信回線使用料、市内データセンターのストレージサービス利用料が含まれます。補助金は、企業の立地促進や地域産業の活性化を目的としています。",
+  "summary_src_hash": "9ecadf37d237c5a023b5ef05b4074afe2eac6374"
  },
  "a0WJ200000CDVn4MAH": {
   "id": "a0WJ200000CDVn4MAH",
@@ -3719,8 +3719,8 @@
   "is_enable_multiple_request": false,
   "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004YQ93UAG",
   "institution_name": "【北海道旭川市】旭川市工業等振興促進条例に基づく助成等",
-  "summary_src_hash": "5936afb4720a814dbeb47f35ce5ca7c9ed61e7fc",
-  "summary": "本補助金は、旭川市内に工場、事業所、試験研究施設または特定業務施設を新設または増設する事業者に対して、課税免除や助成金を交付するものです。対象事業には、工場等設置助成金、土地取得助成金、工場等改修助成金、環境配慮型施設整備助成金、雇用助成金、操業前研修助成金、操業助成金が含まれます。これにより市の経済活性化と雇用機会の拡大を図ります。"
+  "summary": "本補助金は、旭川市内に工場、事業所、試験研究施設または特定業務施設を新設または増設する事業者に対して、課税免除や助成金を交付するものです。対象事業には、工場等設置助成金、土地取得助成金、工場等改修助成金、環境配慮型施設整備助成金、雇用助成金、操業前研修助成金、操業助成金が含まれます。これにより市の経済活性化と雇用機会の拡大を図ります。",
+  "summary_src_hash": "5936afb4720a814dbeb47f35ce5ca7c9ed61e7fc"
  },
  "a0WfQ000003ps4fUAA": {
   "id": "a0WfQ000003ps4fUAA",
@@ -3880,8 +3880,8 @@
   "is_enable_multiple_request": true,
   "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004BTqnUAG",
   "institution_name": "在宅医療現場における防犯機器等導入支援事業",
-  "summary_src_hash": "0e6ca08a900b8580d18fcd72f990a31a3a357f37",
-  "summary": "東京都の補助金は、在宅医療現場における医療従事者へのハラスメント対策として、防犯機器の導入を支援するものです。対象となる経費は、訪問診療時のセキュリティ確保に必要な防犯機器の初度整備に係る費用です。補助金は、医療機関が申請でき、補助上限額は5万円です。"
+  "summary": "東京都の補助金は、在宅医療現場における医療従事者へのハラスメント対策として、防犯機器の導入を支援するものです。対象となる経費は、訪問診療時のセキュリティ確保に必要な防犯機器の初度整備に係る費用です。補助金は、医療機関が申請でき、補助上限額は5万円です。",
+  "summary_src_hash": "0e6ca08a900b8580d18fcd72f990a31a3a357f37"
  },
  "a0WfQ0000040nWHUAY": {
   "id": "a0WfQ0000040nWHUAY",
@@ -4386,29 +4386,6 @@
   "institution_name": "都型放課後等デイサービス事業",
   "summary": "この補助金は、東京都内で実施される都型放課後等デイサービス事業に対して、質の高いサービスの実施を推進するためのものです。具体的には、放課後等デイサービスガイドラインに基づく支援を行う事業者が対象となり、サービスの向上に取り組むことを目的としています。",
   "summary_src_hash": "0f595b06b03cc42af2a72b01c8f3abc5e12d146c"
- },
- "a0WfQ0000043Od4UAE": {
-  "id": "a0WfQ0000043Od4UAE",
-  "name": "S-00010028",
-  "title": "「ポスト5G情報通信システム基盤強化研究開発事業（社会課題解決に向けた量子コンピュータ次世代機開発・実証の加速）」（b-2：人材育成）の追加公募",
-  "subsidy_catch_phrase": null,
-  "detail": "<p><span style=\"font-size: 16px;\">国立研究開発法人新エネルギー・産業技術総合開発機構（NEDO）は、「ポスト5G情報通信システム基盤強化研究開発事業（社会課題解決に向けた量子コンピュータ次世代機開発・実証の加速）」（b-2：人材育成）の実施者を広く一般に公募いたします。本件について受託を希望する方は、NEDO HPをご確認いただき御応募ください。</span></p><p><a href=\"https://www.nedo.go.jp/koubo/CD2_100459.html\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"font-size: 16px;\">https://www.nedo.go.jp/koubo/CD2_100459.html</a></p>",
-  "use_purpose": "研究開発・実証事業を行いたい",
-  "industry": "学術研究、専門・技術サービス業",
-  "target_area_search": "全国",
-  "target_area_detail": null,
-  "target_number_of_employees": "従業員数の制約なし",
-  "subsidy_rate": null,
-  "subsidy_max_limit": 0,
-  "acceptance_start_datetime": "2026-11-20T01:00Z",
-  "acceptance_end_datetime": "2026-12-22T03:00Z",
-  "project_end_deadline": null,
-  "request_reception_presence": "有",
-  "is_enable_multiple_request": true,
-  "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ0000043Od4UAE",
-  "institution_name": "ポスト５Ｇ情報通信システム基盤強化研究開発事業",
-  "summary": "この補助金は、ポスト5G情報通信システム基盤の強化を目的とした研究開発事業に関連しており、特に社会課題解決に向けた量子コンピュータの次世代機の開発と実証を加速するための人材育成に使える。",
-  "summary_src_hash": "29b2dcbf1cc3de4b82470d78ba5e074db534f1e3"
  },
  "a0WJ200000CDY7KMAX": {
   "id": "a0WJ200000CDY7KMAX",
