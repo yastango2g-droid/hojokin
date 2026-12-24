@@ -16,8 +16,8 @@ https://yastango2g-droid.github.io/hojokin/topic/town.html
 https://yastango2g-droid.github.io/hojokin/topic/event.html
 https://yastango2g-droid.github.io/hojokin/topic/disaster.html
 https://yastango2g-droid.github.io/hojokin/topic/succession.html
-https://yastango2g-droid.github.io/hojokin/area/nationwide.html
 https://yastango2g-droid.github.io/hojokin/area/tokyo.html
+https://yastango2g-droid.github.io/hojokin/area/nationwide.html
 https://yastango2g-droid.github.io/hojokin/area/aichi.html
 https://yastango2g-droid.github.io/hojokin/area/fukuoka.html
 https://yastango2g-droid.github.io/hojokin/area/nagano.html
@@ -28,8 +28,6 @@ https://yastango2g-droid.github.io/hojokin/area/miyazaki.html
 https://yastango2g-droid.github.io/hojokin/area/osaka.html
 https://yastango2g-droid.github.io/hojokin/area/hokkaido.html
 https://yastango2g-droid.github.io/hojokin/area/mie.html
-https://yastango2g-droid.github.io/hojokin/s/a0WfQ000003cAFxUAM.html
-https://yastango2g-droid.github.io/hojokin/s/a0WfQ000003rYGLUA2.html
 https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDa1bMAD.html
 https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDddZMAT.html
 https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDddaMAD.html
