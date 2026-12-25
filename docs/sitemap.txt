@@ -28,7 +28,6 @@ https://yastango2g-droid.github.io/hojokin/area/miyazaki.html
 https://yastango2g-droid.github.io/hojokin/area/osaka.html
 https://yastango2g-droid.github.io/hojokin/area/hokkaido.html
 https://yastango2g-droid.github.io/hojokin/area/mie.html
-https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDa1bMAD.html
 https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDddZMAT.html
 https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDddaMAD.html
 https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDddbMAD.html
@@ -73,6 +72,9 @@ https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDe4nMAD.html
 https://yastango2g-droid.github.io/hojokin/s/a0WfQ000004HcxpUAC.html
 https://yastango2g-droid.github.io/hojokin/s/a0WfQ000004XbmTUAS.html
 https://yastango2g-droid.github.io/hojokin/s/a0WfQ000004LT4jUAG.html
+https://yastango2g-droid.github.io/hojokin/s/a0WfQ000004gVI2UAM.html
+https://yastango2g-droid.github.io/hojokin/s/a0WfQ000004gVI1UAM.html
+https://yastango2g-droid.github.io/hojokin/s/a0WfQ000004gVI3UAM.html
 https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDYq2MAH.html
 https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDa1RMAT.html
 https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDVn4MAH.html
@@ -217,6 +219,7 @@ https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDOsKMAX.html
 https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDY2OMAX.html
 https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDYnpMAH.html
 https://yastango2g-droid.github.io/hojokin/s/a0W2x000003QZLqEAO.html
+https://yastango2g-droid.github.io/hojokin/s/a0WfQ000004U5zFUAS.html
 https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDK7KMAX.html
 https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDY6cMAH.html
 https://yastango2g-droid.github.io/hojokin/s/a0WJ200000CDY6dMAH.html
