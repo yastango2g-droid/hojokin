@@ -4844,8 +4844,8 @@
   "is_enable_multiple_request": true,
   "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004kR2vUAE",
   "institution_name": "病院診療情報デジタル推進事業",
-  "summary_src_hash": "fe81bc75c856e97e84798105b72a7cd7ef7a3d33",
-  "summary": "この補助金は、医科診療所における電子カルテシステムの導入を支援するもので、地域内での診療情報の共有や連携を促進することを目的としています。対象は、通常の補助金申請スケジュールでは整備が難しい医科診療所です。補助金は、診療所の病床数に応じた基準額に基づき支給されます。"
+  "summary": "この補助金は、医科診療所における電子カルテシステムの導入を支援するもので、地域内での診療情報の共有や連携を促進することを目的としています。対象は、通常の補助金申請スケジュールでは整備が難しい医科診療所です。補助金は、診療所の病床数に応じた基準額に基づき支給されます。",
+  "summary_src_hash": "fe81bc75c856e97e84798105b72a7cd7ef7a3d33"
  },
  "a0WfQ000004SP1BUAW": {
   "id": "a0WfQ000004SP1BUAW",
@@ -4867,8 +4867,8 @@
   "is_enable_multiple_request": true,
   "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004SP1BUAW",
   "institution_name": "病院診療情報デジタル推進事業",
-  "summary_src_hash": "c133dc4904ec6c3db5d5fda3b52439a237dd0c82",
-  "summary": "この補助金は、病院における電子カルテシステムの導入及び更新を支援することを目的としています。地域内での診療情報の共有や連携を促進するために、病院が対象となります。補助金は、病床数に基づく基準額と実支出額の低い方に対して、補助率を適用した金額が支給されます。"
+  "summary": "この補助金は、病院における電子カルテシステムの導入及び更新を支援することを目的としています。地域内での診療情報の共有や連携を促進するために、病院が対象となります。補助金は、病床数に基づく基準額と実支出額の低い方に対して、補助率を適用した金額が支給されます。",
+  "summary_src_hash": "c133dc4904ec6c3db5d5fda3b52439a237dd0c82"
  },
  "a0WJ200000CDQuHMAX": {
   "id": "a0WJ200000CDQuHMAX",
